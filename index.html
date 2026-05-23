@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جمعية آيت معلا الكبرى | الموقع الرسمي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<!-- FIX 3: scripts moved to end of body with defer removed (inline scripts handle DOM after load) -->
+<body>
+
+<!-- ===== HEADER / NAVBAR ===== -->
+<header class="main-header" id="home">
+
+<button class="hamburger" id="hamburger-btn" aria-label="القائمة" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+    <nav class="navbar">
+        <div class="logo"><img src="images/WhatsApp Image 2026-05-22 at 6.19.32 PM.jpeg" alt="الشعار"></div>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="scrollToTop(event)" data-ar="الرئيسية" data-fr="Accueil" data-ber="ⴰⵙⴰⴳⵎ">الرئيسية</a></li>
+            <li><a href="#about" data-ar="من نحن" data-fr="Qui sommes-nous" data-ber="ⵎⴰⵏⵏⴰ ⵏⵖ">من نحن</a></li>
+            <li><a href="#teams" data-ar="الفرق الرياضية" data-fr="Équipes sportives" data-ber="ⵉⵙⴳⴳⵯⴰⵙⵏ">الفرق الرياضية</a></li>
+            <li><a href="#organization" data-ar="الهيكل التنظيمي" data-fr="Organisation" data-ber="ⵜⴰⵙⵏⵜⴰⵢⵜ">الهيكل التنظيمي</a></li>
+            <li><a href="#contact" data-ar="اتصل بنا" data-fr="Contactez-nous" data-ber="ⵎⵢⴰⵡⴰⴹ">اتصل بنا</a></li>
+        </ul>
+
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="switchLang('ar')" id="btn-ar">عر</button>
+            <button class="lang-btn" onclick="switchLang('fr')" id="btn-fr">FR</button>
+            <button class="lang-btn" onclick="switchLang('ber')" id="btn-ber">ⵜⴰⵎ</button>
+        </div>
+    </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="badge" data-ar="نادي التميز" data-fr="Club d'excellence" data-ber="ⴰⵙⵉⵏⴰⴳ ⵏ ⵓⵜⵜⴰⵢ">نادي التميز</span>
+        <h1 data-ar="جمعية آيت معلا الكبرى" data-fr="Association Aït Maâlla" data-ber="ⵜⴰⵎⵙⵉⵔⵜ ⵏ ⴰⵢⵜ ⵎⵄⵍⵍⴰ">جمعية آيت معلا الكبرى</h1>
+        <p data-ar="نصنع المجد، نبني الشباب، ونحتفي بالهوية." data-fr="Nous créons la gloire, formons la jeunesse et célébrons l'identité." data-ber="ⵏⵙⴽⵔ ⵜⴰⵎⴰⵣⵉⵔⵜ, ⵏⴱⵏⵓ ⵜⵓⵔⵙⴰ.">نصنع المجد، نبني الشباب، ونحتفي بالهوية.</p>
+        <div class="hero-btns">
+            <a href="#about" class="btn-gold" data-ar="اكتشف المزيد" data-fr="Découvrir" data-ber="ⵙⵙⵉⵜⵉⵡ">اكتشف المزيد</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MATCH BAR ===== -->
+<section class="match-bar">
+    <div class="container"></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-content">
+                <span class="section-badge" data-ar="من نحن" data-fr="Qui sommes-nous" data-ber="ⵎⴰⵏⵏⴰ ⵏⵖ">من نحن</span>
+                <h2 data-ar="منارة رياضية واجتماعية في قلب آيت معلا" data-fr="Un phare sportif et social au cœur d'Aït Maâlla" data-ber="ⴰⵎⵙⵙⵓⴷⵙ ⵏ ⵓⵣⵣⵓⵍ ⴷ ⵜⵎⴷⵉⵏⵜ ⵏ ⴰⵢⵜ ⵎⵄⵍⵍⴰ">منارة رياضية واجتماعية في قلب آيت معلا</h2>
+                <p class="main-text" data-ar="تعتبر جمعية آيت معلا الكبرى للرياضة والشباب منارة رياضية واجتماعية تهدف إلى الاستثمار في العنصر البشري وتنمية قدرات الشباب في منطقتنا." data-fr="L'association Aït Maâlla pour le sport et la jeunesse est un phare sportif et social visant à investir dans le capital humain et développer les capacités des jeunes de notre région." data-ber="ⵜⴰⵎⵙⵉⵔⵜ ⵏ ⴰⵢⵜ ⵎⵄⵍⵍⴰ ⵜⴰⵎⴰⵣⵉⵔⵜ ⴷ ⵜⵓⵔⵙⴰ ⵜⵙⵙⵉⵜⵉⵡ ⴰⵙⵓⴼⵓ ⵏ ⵉⴳⵏⵏⴰⵙⵏ.">
+                    تعتبر <strong>جمعية آيت معلا الكبرى للرياضة والشباب</strong> منارة رياضية واجتماعية تهدف إلى الاستثمار في العنصر البشري وتنمية قدرات الشباب في منطقتنا. تأسست الجمعية برؤية طموحة تجعل من الرياضة وسيلة للتربية والاندماج، ومن الشباب محركاً أساسياً للتنمية المحلية.
+                </p>
+                <p class="sub-text" data-ar="نحن لا نقتصر فقط على تلقين قواعد كرة القدم وتطوير المهارات البدنية، بل نعمل على ترسيخ قيم الروح الرياضية، الانضباط، والعمل الجماعي في نفوس ناشئتنا، عبر طاقم غيور يسهر على تأطير المواهب الصاعدة." data-fr="Nous ne nous contentons pas d'enseigner les règles du football, mais nous ancrons les valeurs du fair-play, de la discipline et du travail d'équipe chez nos jeunes, grâce à un encadrement dévoué." data-ber="ⵓⵔ ⵏⵉⴽⴽ ⴷ ⵜⵓⵙⴽⴰ ⵏ ⵉⵣⵔⴼⴰⵏ ⵏ ⵓⵣⵓⵍⵣⵍ, ⵎⴰⵛⵛ ⵏⵙⴽⵔ ⵉⴷⴷⴰⵏ ⵏ ⵜⵎⴷⵉⵏⵜ ⴷ ⵜⵏⵉⵍⵙⵜ ⴷ ⵓⵔⴰⵔ ⵣⴳ ⵜⴳⵔⵙⵜ.">
+                    نحن لا نقتصر فقط على تلقين قواعد كرة القدم وتطوير المهارات البدنية، بل نعمل على ترسيخ قيم الروح الرياضية، الانضباط، والعمل الجماعي في نفوس ناشئتنا، عبر طاقم غيور يسهر على تأطير المواهب الصاعدة.
+                </p>
+            </div>
+
+            <div class="goals-container">
+                <h3 data-ar="أهدافنا الاستراتيجية" data-fr="Nos objectifs stratégiques" data-ber="ⵉⵙⵡⵉⵔⵏ ⵏⵏⵖ">أهدافنا الاستراتيجية</h3>
+                <div class="goals-grid">
+                    <div class="goal-card">
+                        <div class="goal-icon">⚽</div>
+                        <h4 data-ar="التأطير الرياضي" data-fr="Encadrement sportif" data-ber="ⴰⵙⵎⵓⵜⵜⴳ ⵏ ⵓⵣⵓⵍⵣⵍ">التأطير الرياضي</h4>
+                        <p data-ar="اكتشاف وتكوين المواهب الشابة في كرة القدم والرياضات المختلفة." data-fr="Découverte et formation des jeunes talents en football et autres sports." data-ber="ⴰⵙⵙⵉⵜⵉⵡ ⴷ ⵓⵙⵎⵓⵜⵜⴳ ⵏ ⵉⵎⵣⵣⵉⵢⵏ ⴳ ⵓⵣⵓⵍⵣⵍ.">اكتشاف وتكوين المواهب الشابة في كرة القدم والرياضات المختلفة.</p>
+                    </div>
+                    <div class="goal-card">
+                        <div class="goal-icon">💡</div>
+                        <h4 data-ar="التنمية الشبابية" data-fr="Développement jeunesse" data-ber="ⴰⵙⵙⵏⴰⵍ ⵏ ⵜⵓⵔⵙⴰ">التنمية الشبابية</h4>
+                        <p data-ar="تنظيم ندوات، ورشات، ورحلات تهدف إلى صقل شخصية الشاب." data-fr="Organisation de séminaires, ateliers et voyages pour façonner la personnalité du jeune." data-ber="ⴰⵙⵓⴼⵓⵖ ⵏ ⵜⵎⴰⵡⵙⴰⵙⵉⵏ ⴷ ⵉⵙⵍⴽⵉⵏ ⵉⵥⵍⴰⵏ ⵉ ⵜⵓⵔⵙⴰ.">تنظيم ندوات، ورشات، ورحلات تهدف إلى صقل شخصية الشاب.</p>
+                    </div>
+                    <div class="goal-card">
+                        <div class="goal-icon">🌍</div>
+                        <h4 data-ar="الإشعاع المحلي" data-fr="Rayonnement local" data-ber="ⴰⵙⵙⵏⴰⵍ ⴰⵎⴰⴹⵍⴰⵏ">الإشعاع المحلي</h4>
+                        <p data-ar="تمثيل المنطقة في الدوريات والبطولات وبناء شراكات استراتيجية." data-fr="Représenter la région dans les ligues et championnats et bâtir des partenariats stratégiques." data-ber="ⴰⵙⵡⵓⵔⵉ ⵏ ⵜⵎⴰⵣⵉⵔⵜ ⴳ ⵉⴷⵍⵉⵙⵏ ⴷ ⵉⵎⵙⴰⵡⵔⵏ.">تمثيل المنطقة في الدوريات والبطولات وبناء شراكات استراتيجية.</p>
+                    </div>
+                    <div class="goal-card">
+                        <div class="goal-icon">🤝</div>
+                        <h4 data-ar="العمل الاجتماعي" data-fr="Action sociale" data-ber="ⴰⵙⵡⵓⵔⵉ ⴰⵏⴰⵎⵓⵏ">العمل الاجتماعي</h4>
+                        <p data-ar="تفعيل دور الرياضة كأداة لمحاربة الهدر المدرسي والظواهر السلبية." data-fr="Utiliser le sport comme outil pour lutter contre l'abandon scolaire et les phénomènes négatifs." data-ber="ⴰⵙⵙⵡⵓⵔⵉ ⵏ ⵓⵣⵓⵍⵣⵍ ⴱⴷⴷⴰ ⵜⵉⵔⴰⵜ ⵏ ⵉⵙⵓⵔ ⵉⵍⵍⴰⵏ.">تفعيل دور الرياضة كأداة لمحاربة الهدر المدرسي والظواهر السلبية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TEAMS ===== -->
+<section id="teams" class="teams-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge" data-ar="مدرسة التكوين" data-fr="École de formation" data-ber="ⵜⴰⵎⴷⵔⴰⵡⵜ ⵏ ⵓⵙⵎⵓⵜⵜⴳ">مدرسة التكوين</span>
+            <h2 data-ar="فرق الجمعية والفئات العمرية" data-fr="Équipes de l'association et catégories d'âge" data-ber="ⵉⵙⴳⴳⵯⴰⵙⵏ ⴷ ⵉⵙⴳⴳⵯⴰⵙⵏ ⵏ ⵓⵣⵎⵣ">فرق الجمعية والفئات العمرية</h2>
+            <p data-ar="انقر على أي فئة لاستكشاف التفاصيل" data-fr="Cliquez sur une catégorie pour explorer les détails" data-ber="ⴽⵛⵎ ⵙ ⵓⵙⴳⴳⵯⴰⵙ ⴰⴷ ⵜⵙⵙⵉⵜⵉⵡⴷ">انقر على أي فئة لاستكشاف التفاصيل</p>
+        </div>
+
+        <div class="teams-grid">
+            <div class="team-card clickable" onclick="openModal('modal-u13')">
+                <div class="team-image">
+                    <img src="team-u13.jpg" alt="البراعم" width="400" height="300" loading="lazy">
+                    <div class="age-badge">U13</div>
+                </div>
+                <div class="team-info">
+                    <h4 data-ar="فئة البراعم" data-fr="Catégorie Benjamins" data-ber="ⴰⵙⴳⴳⵯⴰⵙ ⵏ ⵉⵎⵣⵣⵉⵢⵏ">فئة البراعم</h4>
+                    <p data-ar="بداية المسار التنافسي" data-fr="Début du parcours compétitif" data-ber="ⵜⵉⵎⵓⵏⵜ ⵏ ⵓⵣⵣⵓⵍ">بداية المسار التنافسي</p>
+                    <span class="more-btn" data-ar="التفاصيل +" data-fr="Détails +" data-ber="ⵉⵎⵔⵙⵍⵏ +">التفاصيل +</span>
+                </div>
+            </div>
+
+            <div class="team-card clickable" onclick="openModal('modal-u15')">
+                <div class="team-image">
+                    <img src="team-u15.jpg" alt="الفتيان" width="400" height="300" loading="lazy">
+                    <div class="age-badge">U15</div>
+                </div>
+                <div class="team-info">
+                    <h4 data-ar="فئة الفتيان" data-fr="Catégorie Minimes" data-ber="ⴰⵙⴳⴳⵯⴰⵙ ⵏ ⵉⴽⴼⴰⴷⵏ">فئة الفتيان</h4>
+                    <p data-ar="تطوير المهارات والتكتيك" data-fr="Développement des compétences et de la tactique" data-ber="ⴰⵙⵙⵏⴰⵍ ⵏ ⵜⵎⴰⵎⴽⵉⵏ">تطوير المهارات والتكتيك</p>
+                    <span class="more-btn" data-ar="التفاصيل +" data-fr="Détails +" data-ber="ⵉⵎⵔⵙⵍⵏ +">التفاصيل +</span>
+                </div>
+            </div>
+
+            <div class="team-card clickable" onclick="openModal('modal-u17')">
+                <div class="team-image">
+                    <img src="images/474762331_557899750586644_7449170300803425134_n (1).jpg" alt="الشبان" width="400" height="300" loading="lazy">
+                    <div class="age-badge">U17</div>
+                </div>
+                <div class="team-info">
+                    <h4 data-ar="فئة الشبان" data-fr="Catégorie Cadets" data-ber="ⴰⵙⴳⴳⵯⴰⵙ ⵏ ⵉⵣⵡⴰⵔⵏ">فئة الشبان</h4>
+                    <p data-ar="عتبة المنافسة الحقيقية" data-fr="Seuil de la vraie compétition" data-ber="ⵜⵉⵎⴰⵡⵜ ⵏ ⵓⵣⵣⵓⵍ ⴰⵎⵉⵏ">عتبة المنافسة الحقيقية</p>
+                    <span class="more-btn" data-ar="التفاصيل +" data-fr="Détails +" data-ber="ⵉⵎⵔⵙⵍⵏ +">التفاصيل +</span>
+                </div>
+            </div>
+
+            <div class="team-card clickable" onclick="openModal('modal-u19')">
+                <div class="team-image">
+                    <img src="images/587929534_800354603007823_5190725407066734826_n (1).jpg" alt="الأمل" width="400" height="300" loading="lazy">
+                    <div class="age-badge">U19</div>
+                </div>
+                <div class="team-info">
+                    <h4 data-ar="فئة الأمل" data-fr="Catégorie Espoirs" data-ber="ⴰⵙⴳⴳⵯⴰⵙ ⵏ ⵜⵉⵡⵡⵓⵔⵉ">فئة الأمل</h4>
+                    <p data-ar="النواة الاحتياطية للكبار" data-fr="Le vivier de réserve pour les seniors" data-ber="ⵜⵉⵎⴰⵡⵜ ⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ">النواة الاحتياطية للكبار</p>
+                    <span class="more-btn" data-ar="التفاصيل +" data-fr="Détails +" data-ber="ⵉⵎⵔⵙⵍⵏ +">التفاصيل +</span>
+                </div>
+            </div>
+
+            <div class="team-card highlight-team clickable" onclick="openModal('modal-senior')">
+                <div class="team-image">
+                    <img src="images/1713004176237.JPG" alt="الكبار" width="400" height="300" loading="lazy">
+                    <div class="age-badge">SENIORS</div>
+                </div>
+                <div class="team-info">
+                    <h4 data-ar="الفريق الأول" data-fr="Première équipe" data-ber="ⴰⵙⴳⴳⵯⴰⵙ ⴰⵎⵣⵡⴰⵔⵓ">الفريق الأول</h4>
+                    <p data-ar="واجهة وفخر الجمعية" data-fr="Vitrine et fierté de l'association" data-ber="ⴰⵙⵡⵉⵔ ⵏ ⵜⵎⵙⵉⵔⵜ">واجهة وفخر الجمعية</p>
+                    <span class="more-btn" data-ar="التفاصيل +" data-fr="Détails +" data-ber="ⵉⵎⵔⵙⵍⵏ +">التفاصيل +</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MODALS TEAMS ===== -->
+<div id="modal-u13" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-u13')">&times;</span>
+        <div class="modal-flex">
+            <div class="modal-img-side"><img src="team-u13.jpg" alt="البراعم" loading="lazy"></div>
+            <div class="modal-text-side">
+                <h2>فئة البراعم (U13)</h2>
+                <h4 class="gold-txt">مرحلة الاكتشاف</h4>
+                <p>تلقين المهارات التقنية الأساسية والتموضع الصحيح داخل رقعة الميدان.</p>
+                <ul>
+                    <li>الهدف: ضبط التمرير والمراوغة</li>
+                    <li>المنافسة: دوريات محلية وودية</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-u15" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-u15')">&times;</span>
+        <div class="modal-flex">
+            <div class="modal-img-side"><img src="team-u15.jpg" alt="الفتيان" loading="lazy"></div>
+            <div class="modal-text-side">
+                <h2>فئة الفتيان (U15)</h2>
+                <h4 class="gold-txt">التطوير التكتيكي</h4>
+                <p>التركيز على القوة البدنية المتوسطة وتطبيق الخطط التكتيكية البسيطة.</p>
+                <ul>
+                    <li>المدرب: طاقم تقني متخصص</li>
+                    <li>المشاركة: بطولة العصبة الجهوية</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-u17" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-u17')">&times;</span>
+        <div class="modal-flex">
+            <div class="modal-img-side"><img src="images/475136850_556198524090100_7953058157515706520_n.jpg" alt="الشبان" loading="lazy"></div>
+            <div class="modal-text-side">
+                <h2>فئة الشبان (U17)</h2>
+                <h4 class="gold-txt">عتبة المنافسة</h4>
+                <p>تحضير اللاعبين للمستويات العالية من خلال تمارين بدنية وتقنية مكثفة.</p>
+                <ul>
+                    <li>الأعمار: 16 و 17 سنة</li>
+                    <li>الهدف: صقل الهوية الكروية للاعب</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-u19" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-u19')">&times;</span>
+        <div class="modal-flex">
+            <div class="modal-img-side"><img src="images/587929534_800354603007823_5190725407066734826_n.jpg" alt="الأمل" loading="lazy"></div>
+            <div class="modal-text-side">
+                <h2>فئة الأمل (U19)</h2>
+                <h4 class="gold-txt">ما قبل الاحتراف</h4>
+                <p>خزان الفريق الأول، حيث يتم انتقاء أجود العناصر لتمثيل الكبار.</p>
+                <ul>
+                    <li>التركيز: الجاهزية البدنية القصوى</li>
+                    <li>المهمة: تعويض غيابات الفريق الأول</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-senior" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-senior')">&times;</span>
+        <div class="modal-flex">
+            <div class="modal-img-side"><img src="images/1713004176237.JPG" alt="الفريق الأول" loading="lazy"></div>
+            <div class="modal-text-side">
+                <h2>الفريق الأول (Senior)</h2>
+                <h4 class="gold-txt">سفراء آيت معلا</h4>
+                <p>النخبة التي تمثل الجمعية في البطولات الرسمية، بمزيج من الشباب والخبرة.</p>
+                <ul>
+                    <li>الأهداف: تحقيق الصعود وتشريف المنطقة</li>
+                    <li>المدرب الرئيسي: طاقم كفؤ</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="gallery-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge" data-ar="الأرشيف المرئي" data-fr="Archives visuelles" data-ber="ⵜⴰⵙⵇⵇⴰⵎⵜ ⵏ ⵜⵡⵍⴰⴼⵜ">الأرشيف المرئي</span>
+            <h2 data-ar="مكتبة الصور" data-fr="Médiathèque" data-ber="ⵜⴰⵙⴷⵍⵉⵙⵜ ⵏ ⵜⵡⵍⴰⴼⵉⵏ">مكتبة الصور</h2>
+            <p data-ar="اختر الألبوم لاستعراض الصور والمحتوى" data-fr="Choisissez un album pour parcourir les photos" data-ber="ⵙⵜⵉ ⴰⵍⴱⵓⵎ ⴰⴷ ⵜⵙⵙⵉⵜⵉⵡⴷ">اختر الألبوم لاستعراض الصور والمحتوى</p>
+        </div>
+
+        <div class="album-grid">
+            <div class="album-card" onclick="openModal('album-matches')">
+                <div class="album-cover">
+                    <img src="images/WhatsApp Image 2026-05-21 at 12.14.47 AM.jpeg" alt="المباريات">
+                    <div class="album-count">صور</div>
+                </div>
+                <div class="album-info">
+                    <h4 data-ar="ألبوم المباريات الرسمية" data-fr="Album Matchs officiels" data-ber="ⴰⵍⴱⵓⵎ ⵏ ⵉⵎⵙⴰⵡⵔⵏ">ألبوم المباريات الرسمية</h4>
+                    <span data-ar="عرض المكتبة" data-fr="Voir la médiathèque" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض المكتبة <i class="fas fa-chevron-left"></i></span>
+                </div>
+            </div>
+
+            <div class="album-card" onclick="openModal('album-training')">
+                <div class="album-cover">
+                    <img src="images/WhatsApp Image 2026-05-21 at 12.06.25 AM.jpeg" alt="التدريبات">
+                    <div class="album-count">صور</div>
+                </div>
+                <div class="album-info">
+                    <h4 data-ar="ألبوم الحصص التدريبية" data-fr="Album Séances d'entraînement" data-ber="ⴰⵍⴱⵓⵎ ⵏ ⵉⵙⵓⵔⵉⵏ">ألبوم الحصص التدريبية</h4>
+                    <span data-ar="عرض المكتبة" data-fr="Voir la médiathèque" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض المكتبة <i class="fas fa-chevron-left"></i></span>
+                </div>
+            </div>
+
+            <div class="album-card" onclick="openModal('album-events')">
+                <div class="album-cover">
+                    <img src="images/WhatsApp Image 2026-05-21 at 12.20.02 AM (1).jpeg" alt="الأنشطة">
+                    <div class="album-count">صور</div>
+                </div>
+                <div class="album-info">
+                    <h4 data-ar="ألبوم الأنشطة والرحلات" data-fr="Album Activités et voyages" data-ber="ⴰⵍⴱⵓⵎ ⵏ ⵜⵡⵓⵔⵉⵡⵉⵏ">ألبوم الأنشطة والرحلات</h4>
+                    <span data-ar="عرض المكتبة" data-fr="Voir la médiathèque" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض المكتبة <i class="fas fa-chevron-left"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- نوافذ الألبومات -->
+<div id="album-matches" class="modal">
+    <div class="modal-content full-gallery">
+        <span class="close" onclick="closeModal('album-matches')">&times;</span>
+        <h3>صور المباريات الرسمية</h3>
+        <div class="gallery-inside-modal">
+            <img src="images/474855030_556203544089598_4496941017798603650_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <!-- FIX 1: أضفنا onclick="zoomImg(this.src)" الناقص -->
+            <img src="images/474909849_556202427423043_603927744614847230_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/474774309_557895183920434_4049399722930598723_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475033317_556202167423069_8765835249119648699_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/474880127_556202967422989_1744259042828833397_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/474932968_556202070756412_2790449808675445012_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475054220_556202457423040_4542864516741490267_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475078699_556202297423056_1905317345117836011_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475084136_557899603919992_8557579964250638195_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475113026_556198534090099_6473018305696345822_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475114715_556203517422934_4923175796202656776_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475121048_556202944089658_4645905752226709960_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475135956_556200764089876_5576202160035633865_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136158_556202420756377_31479654271371263_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136173_556202170756402_6786358399521059285_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136295_556200787423207_1035514975906614324_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136582_556202210756398_9123208102055981867_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136644_556200800756539_8653850006268890467_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136842_556202260756393_8255658206374408341_n - Copy.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136850_556198524090100_7953058157515706520_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475136857_556202054089747_9004696042355361902_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475137166_556202284089724_5848717664608824363_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475137546_556202067423079_3402742703097398477_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475137954_556201024089850_7673147019477247136_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475138313_556200774089875_271955828766079867_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475138465_556202160756403_8562065399975439911_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475138772_556201137423172_321735246129044312_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475138961_556200904089862_4863938767378673018_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475139237_556200767423209_4451852926920544310_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475139661_556203087422977_4388334404209672422_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475139680_556203587422927_7957133000797368555_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475139682_556202144089738_3729961074199883212_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475140231_556200880756531_6393598561516466516_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475140840_556201004089852_1188528788254884744_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475262546_556202424089710_7041124225523276202_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475141980_556202087423077_7747435103277624675_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475153040_556201030756516_2159205633066719915_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475155395_556202400756379_56504646081251088_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475156685_556200954089857_5410678354857407097_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475176511_556202404089712_2980966450571726349_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475182433_556202234089729_6141665701839951736_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475191855_556200854089867_2962846306993426559_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475201798_556202380756381_2241442882321412476_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475269091_556203590756260_7532640413807864354_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475249580_556202507423035_8595254196407905467_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475265404_556202494089703_8557957047215062929_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475291862_556201037423182_1038731269541208572_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475340879_556203527422933_3406031752970887921_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475361822_556202994089653_2990786627043233826_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475372898_557899807253305_8071699002932575375_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475377840_556203040756315_7682066997829024263_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475406526_556202347423051_37704850159946703_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475428575_556200890756530_5715354730105518492_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475428575_556202414089711_2024753480285757078_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475435130_556200877423198_8312738425004830678_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475479585_556202437423042_1143565819861061517_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475647375_556201040756515_7664321596622890115_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475678856_556200934089859_5801794003282305438_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475534805_556202974089655_1391062839319759950_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475576577_556202950756324_4106266617303908853_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475635933_556202277423058_418161785506306020_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/475717691_556202270756392_3398630543986809515_n.jpg" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003345404.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003345785.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003346353.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003346591.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003346732.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003346881.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003347336.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003348727.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003347910.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003348157.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003348880.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003348925.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003348969.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003349130.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003349279.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003349427.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003349582.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003349890.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003350066.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003350431.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003350633.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003350970.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713003351789.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004173823.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004173844.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004174337.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004174674.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004174914.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004175090.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004175245.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004175401.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004175820.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004175666.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004176079.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004176104.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004176136.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004176215.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+            <img src="images/1713004176237.JPG" onclick="zoomImg(this.src)" alt="صورة مباراة">
+        </div>
+    </div>
+</div>
+
+<div id="album-training" class="modal">
+    <div class="modal-content full-gallery">
+        <span class="close" onclick="closeModal('album-training')">&times;</span>
+        <h3>صور التداريب</h3>
+        <div class="gallery-inside-modal">
+            <img src="images/476161485_562787203431232_8977317568509894460_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/476235765_562786933431259_541537104216875373_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/476442445_562787170097902_5206807464097005663_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/476786062_562787160097903_4603060275554887362_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/476892652_562787150097904_6503603609104279698_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/558913587_759235633786387_5059265620419099588_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/559081318_759236143786336_6144923432859922125_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/559126904_759236903786260_8406953086334467373_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/559181785_759235187119765_1720335012001466541_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+            <img src="images/560064566_759234987119785_8828920379192143943_n.jpg" onclick="zoomImg(this.src)" alt="صورة تدريب">
+        </div>
+    </div>
+</div>
+
+<div id="album-events" class="modal">
+    <div class="modal-content full-gallery">
+        <span class="close" onclick="closeModal('album-events')">&times;</span>
+        <h3>صور الأنشطة والرحلات</h3>
+        <div class="gallery-inside-modal">
+            <img src="images/587929534_800354603007823_5190725407066734826_n (1).jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/587929534_800354603007823_5190725407066734826_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588440813_801200439589906_8918626561067267539_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588461019_799509733092310_6332292775912820589_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588471270_801200702923213_8991605966252201477_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588615274_801200799589870_898800589217395366_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588632039_801204419589508_4227120258579302772_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588648542_800352983007985_4013176851972081667_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588710042_801203942922889_3674547847046774695_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588717486_801199669589983_8932538196198239373_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588731758_801189596257657_7632225710550567461_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/588765435_801202196256397_3702856006886102557_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589017527_801201112923172_4999318352925337433_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589068877_801249042918379_2803688594224710995_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589297302_801202842922999_4724965235858473479_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589597645_801203219589628_1607094900224088071_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589731621_801201759589774_5394191794694093605_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589783460_801203139589636_6310359350001992043_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/589948968_800353503007933_6782168518774902129_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590006627_801200489589901_4094133200517956784_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590008970_801249656251651_468046020543815068_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590308278_801249089585041_3563015902820848456_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590320569_801204366256180_3704185437303206751_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590691534_801201922923091_5804670470756027647_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590730743_801248949585055_3176822100381238241_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/590743442_801190482924235_4567725209894965283_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/591492063_801249792918304_6772255196561548610_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/591549898_801204276256189_440672157806986465_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+            <img src="images/591815154_801190066257610_2705094118676915385_n.jpg" onclick="zoomImg(this.src)" alt="صورة نشاط">
+        </div>
+    </div>
+</div>
+
+<!-- نافذة تكبير الصورة -->
+<div id="imageViewer" class="viewer-container" onclick="closeViewer()">
+    <span class="viewer-close">&times;</span>
+    <img id="viewerImg" src="" alt="صورة مكبرة">
+</div>
+
+<!-- ===== ORGANIZATION ===== -->
+<section class="org-section" id="organization">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge" data-ar="الإدارة" data-fr="Administration" data-ber="ⵜⴰⵏⴱⴰⴹⵜ">الإدارة</span>
+            <h2 data-ar="الهيكل التنظيمي الرسمي" data-fr="Structure organisationnelle officielle" data-ber="ⵜⴰⵙⵏⵜⴰⵢⵜ ⵜⴰⵔⵙⵎⵉⵖⵜ">الهيكل التنظيمي الرسمي</h2>
+            <p data-ar="اضغط على أي بطاقة لعرض تفاصيل العضو وصورته" data-fr="Cliquez sur une carte pour afficher les détails du membre" data-ber="ⴽⵛⵎ ⵙ ⵜⴱⵔⵉⴷⵜ ⴰⴷ ⵜⵙⵙⵉⵜⵉⵡⴷ">اضغط على أي بطاقة لعرض تفاصيل العضو وصورته</p>
+        </div>
+
+        <h3 class="group-title" data-ar="المكتب التنفيذي" data-fr="Bureau exécutif" data-ber="ⴰⴱⴰⵔⴰⵣ ⴰⵎⵙⵙⵓⴷⵙ">المكتب التنفيذي</h3>
+        <div class="org-grid">
+            <div class="member-card primary" onclick="openModal('modal-pres')">
+                <div class="card-icon">👑</div>
+                <h4 data-ar="الرئيس" data-fr="Président" data-ber="ⴰⵎⴰⵡⵙⴰⵙ">الرئيس</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card" onclick="openModal('modal-vpres')">
+                <div class="card-icon">🤝</div>
+                <h4 data-ar="نائب الرئيس" data-fr="Vice-président" data-ber="ⴰⵎⵙⵍⴰⵢ ⵏ ⵓⵎⴰⵡⵙⴰⵙ">نائب الرئيس</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card" onclick="openModal('modal-sec')">
+                <div class="card-icon">📝</div>
+                <h4 data-ar="الكاتب العام" data-fr="Secrétaire général" data-ber="ⴰⴽⴰⵜⵉⴱ ⴰⵎⵏⵣⵓ">الكاتب العام</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card" onclick="openModal('modal-treas')">
+                <div class="card-icon">💰</div>
+                <h4 data-ar="أمين المال" data-fr="Trésorier" data-ber="ⴰⵎⵙⵙⵉⵡⵡⴹ ⵏ ⵡⴰⵔⵔⴰⵎⵏ">أمين المال</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card" onclick="openModal('modal-vtreas')">
+                <div class="card-icon">📉</div>
+                <h4 data-ar="نائب أمين المال" data-fr="Vice-trésorier" data-ber="ⴰⵎⵙⵍⴰⵢ ⵏ ⵓⵎⵙⵙⵉⵡⵡⴹ">نائب أمين المال</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card" onclick="openModal('modal-adv')">
+                <div class="card-icon">🏛️</div>
+                <h4 data-ar="المستشارون" data-fr="Conseillers" data-ber="ⵉⵎⵛⴰⵡⵔⵏ">المستشارون</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+        </div>
+
+        <h3 class="group-title" data-ar="اللجان الوظيفية" data-fr="Commissions fonctionnelles" data-ber="ⵉⵎⵙⵓⴷⵙⵏ ⵉⵙⵡⵓⵔⵉⵏ">اللجان الوظيفية</h3>
+        <div class="org-grid">
+            <div class="member-card committee" onclick="openModal('modal-sports')">
+                <div class="card-icon">⚽</div>
+                <h4 data-ar="اللجنة الرياضية" data-fr="Commission sportive" data-ber="ⴰⵎⵙⵓⴷⵙ ⵏ ⵓⵣⵓⵍⵣⵍ">اللجنة الرياضية</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+            <div class="member-card committee" onclick="openModal('modal-media')">
+                <div class="card-icon">📸</div>
+                <h4 data-ar="لجنة الإعلام" data-fr="Commission médias" data-ber="ⴰⵎⵙⵓⴷⵙ ⵏ ⵓⵙⵍⴽⵉⵏ">لجنة الإعلام</h4>
+                <span data-ar="عرض التفاصيل" data-fr="Voir les détails" data-ber="ⵙⵙⵉⵜⵉⵡ">عرض التفاصيل</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MODALS ORGANIZATION ===== -->
+<div id="modal-pres" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-pres')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="president.jpg" alt="رئيس الجمعية" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">المكتب التنفيذي</span><h2 class="member-name">ايت طالب عبد الرحيم</h2><h3 class="member-role gold-txt">الرئيس</h3><hr class="gold-hr"><ul class="task-list"><li><strong>التمثيل القانوني:</strong> يمثل الجمعية أمام القضاء والإدارات العمومية.</li><li><strong>القيادة الاستراتيجية:</strong> السهر على تنفيذ قرارات المكتب وتسطير البرامج السنوية.</li><li><strong>توقيع الشراكات:</strong> إبرام اتفاقيات التعاون مع الفاعلين الاقتصاديين والرياضيين.</li></ul></div></div></div></div>
+<div id="modal-vpres" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-vpres')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="v-president.jpg" alt="نائب الرئيس" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">المكتب التنفيذي</span><h2 class="member-name">[اسم نائب الرئيس هنا]</h2><h3 class="member-role gold-txt">نائب الرئيس</h3><hr class="gold-hr"><ul class="task-list"><li><strong>السند المباشر:</strong> تقديم الدعم الكامل للرئيس في كافة المهام القيادية.</li><li><strong>التدبير عند الغياب:</strong> تولي كافة صلاحيات الرئيس في حال غيابه.</li><li><strong>تنسيق المشاريع:</strong> الإشراف على تنفيذ مشاريع محددة يكلفه بها المكتب.</li></ul></div></div></div></div>
+<div id="modal-sec" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-sec')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="secretary.jpg" alt="الكاتب العام" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">المكتب التنفيذي</span><h2 class="member-name">[اسم الكاتب العام هنا]</h2><h3 class="member-role gold-txt">الكاتب العام</h3><hr class="gold-hr"><ul class="task-list"><li><strong>المحرك الإداري:</strong> صياغة محاضر الاجتماعات والدعوات الرسمية.</li><li><strong>تدبير المراسلات:</strong> استقبال وإرسال كافة المراسلات الرسمية.</li><li><strong>تنظيم الأرشيف:</strong> الحفاظ على كافة الوثائق الإدارية والقانونية.</li></ul></div></div></div></div>
+<div id="modal-treas" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-treas')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="treasurer.jpg" alt="أمين المال" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">الشؤون المالية</span><h2 class="member-name">[اسم أمين المال هنا]</h2><h3 class="member-role gold-txt">أمين المال</h3><hr class="gold-hr"><ul class="task-list"><li><strong>الحارس الأمين:</strong> ضبط كافة المداخيل والمصاريف المالية.</li><li><strong>التقارير المالية:</strong> إعداد التقارير المالية الدورية والسنوية بدقة.</li><li><strong>التوقيع المالي:</strong> توقيع الشيكات والوثائق المالية بجانب الرئيس.</li></ul></div></div></div></div>
+<div id="modal-vtreas" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-vtreas')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="v-treasurer.jpg" alt="نائب أمين المال" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">الشؤون المالية</span><h2 class="member-name">[اسم نائب أمين المال هنا]</h2><h3 class="member-role gold-txt">نائب أمين المال</h3><hr class="gold-hr"><ul class="task-list"><li><strong>المساعد التقني:</strong> تقديم الدعم الفني لأمين المال في ضبط الحسابات.</li><li><strong>تحصيل الانخراطات:</strong> المساهمة في تحصيل واجبات الانخراط من الأعضاء.</li><li><strong>تدبير الصندوق:</strong> المساعدة في إدارة صندوق المصاريف النثرية.</li></ul></div></div></div></div>
+<div id="modal-adv" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-adv')">&times;</span><div class="modal-flex"><div class="modal-img-side"></div><div class="modal-text-side"><span class="section-badge">هيئة القرار</span><h2 class="member-name">[اسم المستشار هنا]</h2><h2 class="member-name">[اسم المستشار هنا]</h2><h2 class="member-name">[اسم المستشار هنا]</h2><h3 class="member-role gold-txt">المستشار</h3><hr class="gold-hr"><ul class="task-list"><li><strong>رسم السياسات:</strong> المساهمة بالخبرة في رسم السياسات العامة.</li><li><strong>توجيه اللجان:</strong> تقديم النصح والمشورة للجان العمل الميدانية.</li><li><strong>التصويت:</strong> المشاركة في التصويت على القرارات الاستراتيجية.</li></ul></div></div></div></div>
+<div id="modal-sports" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-sports')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="sports-comm.jpg" alt="اللجنة الرياضية" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">اللجان الوظيفية</span><h2 class="member-name">[اسم رئيس اللجنة الرياضية هنا]</h2><h3 class="member-role gold-txt">اللجنة الرياضية</h3><hr class="gold-hr"><ul class="task-list"><li><strong>الجوانب التقنية:</strong> الإشراف على التدريبات وتكوين الفئات الصغرى.</li><li><strong>برمجة المباريات:</strong> تنظيم وتنفيذ أجندة المباريات والدوريات.</li><li><strong>التجهيز:</strong> تأمين وتوزيع اللوازم الرياضية لكافة الفرق.</li></ul></div></div></div></div>
+<div id="modal-media" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal-media')">&times;</span><div class="modal-flex"><div class="modal-img-side"><img src="media-comm.jpg" alt="لجنة الإعلام" loading="lazy"></div><div class="modal-text-side"><span class="section-badge">اللجان الوظيفية</span><h2 class="member-name">[اسم رئيس لجنة الإعلام هنا]</h2><h3 class="member-role gold-txt">لجنة الإعلام والتواصل</h3><hr class="gold-hr"><ul class="task-list"><li><strong>المحتوى الرقمي:</strong> إدارة كافة صفحات التواصل الاجتماعي والموقع الرسمي.</li><li><strong>التوثيق:</strong> توثيق الأنشطة الرياضية والاجتماعية بالصور والفيديو.</li><li><strong>التواصل:</strong> ربط الجمعية بجمهورها ونشر الأخبار والمستجدات.</li></ul></div></div></div></div>
+
+<!-- ===== SUPPORT ===== -->
+<section id="support" class="support-section">
+    <div class="container">
+        <div class="support-card">
+            <div class="support-content">
+                <div class="support-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <h3 data-ar="كن شريكاً في صناعة أبطال الغد!" data-fr="Devenez partenaire dans la formation des champions de demain!" data-ber="ⵉⵍⵉ ⴷ ⴰⵎⵙⴷⴰⵡ ⴳ ⵓⵙⴽⵔ ⵏ ⵉⵎⵇⵇⵓⵔⵏ ⵏ ⴰⵙⵙⴰ!">كن شريكاً في صناعة أبطال الغد!</h3>
+                <p class="support-description"
+                   data-ar="بدعمكم نصنع الأمل، ونحوّل أحلام شبابنا إلى إنجازات حقيقية. مساهمتكم اليوم قد تكون السبب في اكتشاف بطل، إنقاذ موهبة، أو رسم مستقبل أفضل لشاب يحتاج فقط إلى فرصة. كل درهم يساهم في بناء جيل قوي، طموح ومليء بالعطاء. كن جزءًا من هذا الأثر الجميل… فالأبطال لا يُصنعون وحدهم."
+                   data-fr="Avec votre soutien, nous créons l'espoir et transformons les rêves de nos jeunes en véritables accomplissements. Votre contribution peut être la raison de la découverte d'un champion, du sauvetage d'un talent, ou du dessin d'un meilleur avenir pour un jeune qui n'a besoin que d'une chance. Chaque dirham contribue à bâtir une génération forte et ambitieuse. Les champions ne se font pas seuls."
+                   data-ber="ⵙ ⵓⵙⵇⵇⵉⵎ ⵏⵏⵓⵏ ⵏⵙⴽⵔ ⵜⴰⵎⵍⵙⴰ, ⵏⵙⵙⵏⴼⵍ ⵉⵡⵏⴳⵉⵎⵏ ⵏ ⵜⵓⵔⵙⴰ ⵙ ⵉⵏⴼⵍⵓⵍⵏ. ⴰⵙⵇⵇⵉⵎ ⵏⵏⵓⵏ ⵉⵣⵎⵔ ⴰⴷ ⵉⵍⵉ ⵜⵉⵏⵙⵙⵏⵜ ⵏ ⵓⵎⵇⵇⵔⴰⵏ. ⵉⵎⵇⵇⵔⴰⵏⵏ ⵓⵔ ⵙⴽⵔⵏ ⵉⵅⴼ ⵏⵏⵙⵏ.">
+                    بدعمكم نصنع الأمل، ونحوّل أحلام شبابنا إلى إنجازات حقيقية. مساهمتكم اليوم قد تكون السبب في اكتشاف بطل، إنقاذ موهبة، أو رسم مستقبل أفضل لشاب يحتاج فقط إلى فرصة. كل درهم يساهم في بناء جيل قوي، طموح ومليء بالعطاء. كن جزءًا من هذا الأثر الجميل… فالأبطال لا يُصنعون وحدهم.
+                </p>
+                <p class="support-quote"
+                   data-ar="تبرعكم اليوم هو استثمار في صحة وعقل شبابنا، وهو اللبنة الأولى لبناء مجتمع حيوي ومبدع."
+                   data-fr="Votre don aujourd'hui est un investissement dans la santé et l'esprit de notre jeunesse, la première pierre d'une société dynamique."
+                   data-ber="ⴰⵙⵇⵇⵉⵎ ⵏⵏⵓⵏ ⴰⵙⵙ ⴰ ⵉⴳⴰ ⵜⴰⵔⵎⵉⵜ ⴳ ⵜⴷⵓⵙⵉ ⵏ ⵜⵓⵔⵙⴰ ⵏⵏⵖ.">
+                    "تبرعكم اليوم هو استثمار في صحة وعقل شبابنا، وهو اللبنة الأولى لبناء مجتمع حيوي ومبدع."
+                </p>
+                <div class="payment-details">
+                    <div class="bank-item">
+                        <span class="label" data-ar="الحساب البنكي (RIB)" data-fr="Compte bancaire (RIB)" data-ber="ⴰⵙⵉⵍⴰⵏ ⴰⵥⵕⴼⴰⵏ (RIB)">الحساب البنكي (RIB)</span>
+                        <div class="rib-box">
+                            <span id="rib-value">0000 0000 0000 0000 0000 0000</span>
+                            <button class="copy-btn" onclick="copyRIB()" data-ar="نسخ" data-fr="Copier" data-ber="ⵙⵙⵓⵔⴼ">نسخ <i class="fas fa-copy"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="support-footer">
+                    <span data-ar="للمزيد من المعلومات، تواصل معنا مباشرة عبر الهاتف أو واتساب." data-fr="Pour plus d'informations, contactez-nous directement par téléphone ou WhatsApp." data-ber="ⵉ ⵓⵎⵏⵉⴷ ⵏ ⵉⵙⴰⵍⴰⵏ, ⵎⵢⴰⵡⴰⴹ ⴷ ⵏⵏⵖ ⵙ ⵓⵜⵉⵍⵉⴼⵓⵏ ⵓⵍⴰ ⵡⴰⵜⵙⴰⴱ.">للمزيد من المعلومات، تواصل معنا مباشرة عبر الهاتف أو واتساب.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge" data-ar="تواصل مع الفريق" data-fr="Contactez l'équipe" data-ber="ⵎⵢⴰⵡⴰⴹ ⴷ ⵓⵙⴳⴳⵯⴰⵙ">تواصل مع الفريق</span>
+            <h2 data-ar="مركز الاتصال والميدان" data-fr="Centre de contact et de terrain" data-ber="ⴰⵙⴳⵎⵎ ⵏ ⵓⵎⵢⴰⵡⴰⴹ">مركز الاتصال والميدان</h2>
+            <p data-ar="نحن هنا للإجابة على استفساراتكم وتلقي مقترحاتكم" data-fr="Nous sommes là pour répondre à vos questions et recevoir vos suggestions" data-ber="ⵏⵍⵍⴰ ⴷⴰ ⴰⴷ ⵏⵔⴰⵔⵓ ⵙ ⵉⵙⵇⵙⵉⵜⵏ ⵏⵏⵓⵏ">نحن هنا للإجابة على استفساراتكم وتلقي مقترحاتكم</p>
+        </div>
+
+        <div class="contact-pitch">
+            <a href="https://wa.me/212600180708" target="_blank" class="contact-card whatsapp">
+                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                <h4>واتساب</h4>
+                <p data-ar="تواصل سريع ومباشر" data-fr="Contact rapide et direct" data-ber="ⵜⴰⵎⵢⴰⵡⴰⴹⵜ ⵜⴰⵣⴳⵣⴰⵡⵜ">تواصل سريع ومباشر</p>
+            </a>
+            <a href="https://www.facebook.com/share/1Bhcqoyemo/?mibextid=wwXIfr" target="_blank" class="contact-card facebook">
+                <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+                <h4>فيسبوك</h4>
+                <p data-ar="تابع آخر أخبارنا" data-fr="Suivez nos dernières nouvelles" data-ber="ⵙⵡⵓⵔⵉ ⵉⵣⵍⵎⴰⵡⵏ ⵏⵏⵖ">تابع آخر أخبارنا</p>
+            </a>
+            <div class="contact-card phone">
+                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                <h4 data-ar="الخط المباشر" data-fr="Ligne directe" data-ber="ⵜⴰⵏⵎⵉⵔⵜ ⵜⴰⵎⴰⵜⴰⵢⵜ">الخط المباشر</h4>
+                <p>06 00 18 07 08</p>
+            </div>
+            <div class="contact-card email">
+                <div class="contact-icon">📧</div>
+                <h4 data-ar="المراسلات الرسمية" data-fr="Correspondances officielles" data-ber="ⵉⵎⴰⵍⵍⴰⵙⵏ ⵉⵔⵙⵎⵉⵖⵏ">المراسلات الرسمية</h4>
+                <p>contact@aitmaala.com</p>
+            </div>
+            <a href="https://www.messenger.com/t/114305914941203" target="_blank" class="contact-card messenger">
+                <div class="contact-icon"><i class="fab fa-facebook-messenger"></i></div>
+                <h4>ميسنجر</h4>
+                <p data-ar="دردشة فيسبوك" data-fr="Chat Facebook" data-ber="ⵜⴰⵎⵢⴰⵡⴰⴹⵜ ⵏ Facebook">دردشة فيسبوك</p>
+            </a>
+            <div class="contact-card stadium clickable" onclick="openModal('modal-map')" style="cursor: pointer;">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h4 data-ar="مقر الجمعية" data-fr="Siège de l'association" data-ber="ⴰⵙⵉⵏⴰⴳ ⵏ ⵜⵎⵙⵉⵔⵜ">مقر الجمعية</h4>
+                <p data-ar="آيت معلا، الملعب البلدي" data-fr="Aït Maâlla, Stade municipal" data-ber="ⴰⵢⵜ ⵎⵄⵍⵍⴰ, ⴰⵙⵉⵏⴰⴳ ⴰⵙⵔⵉⴷ">آيت معلا، الملعب البلدي</p>
+                <small style="color: #c5a059;" data-ar="اضغط لعرض الخريطة" data-fr="Cliquez pour voir la carte" data-ber="ⴽⵛⵎ ⴰⴷ ⵜⵙⵙⵉⵜⵉⵡⴷ">اضغط لعرض الخريطة</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- مودال الخريطة -->
+<div id="modal-map" class="modal" style="align-items:center; justify-content:center;">
+    <div class="modal-content" style="width:70%;max-width:800px;padding:30px;background:#0f172a;border-radius:18px;border:1px solid rgba(197,160,89,0.5);position:relative;">
+        <span class="close" onclick="closeModal('modal-map')">&times;</span>
+        <h3 style="color:#c5a059;text-align:center;margin-bottom:20px;font-size:1.5rem;">📍 موقع مقر الجمعية — آيت معلا</h3>
+        <div style="border-radius:12px;overflow:hidden;border:2px solid rgba(197,160,89,0.3);">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6856.998017052028!2d-8.415033740299089!3d30.760571198282967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb0524ad1d184eb%3A0x5462cd19913cf296!2z2KLZitiqINmF2YDYudmE2Kc!5e0!3m2!1sar!2sma!4v1777426141984!5m2!1sar!2sma" width="100%" height="420" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div style="text-align:center;margin-top:15px;">
+            <a href="https://maps.google.com/?q=30.760571,-8.415034" target="_blank" style="display:inline-block;background:#c5a059;color:#050a14;padding:10px 25px;border-radius:8px;text-decoration:none;font-weight:bold;transition:0.3s;" onmouseover="this.style.background='#e2bc74'" onmouseout="this.style.background='#c5a059'">🗺️ فتح في Google Maps</a>
+        </div>
+    </div>
+</div>
+
+<!-- زر واتساب العائم -->
+<a href="https://wa.me/212600180708" class="floating-whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- شريط الإنجازات -->
+<div class="achievement-bar">
+    <div class="achieve-item"><i class="fas fa-trophy"></i> <span data-ar="بطل دوري الرمضاني" data-fr="Champion du tournoi ramadanesque" data-ber="ⴰⵎⵇⵇⵔⴰⵏ ⵏ ⵓⵎⵙⴰⵡⵔ">بطل دوري الرمضاني</span></div>
+    <div class="achieve-item"><i class="fas fa-users"></i> <span data-ar="+200 شاب مستفيد" data-fr="+200 jeunes bénéficiaires" data-ber="+200 ⵏ ⵜⵓⵔⵙⴰ ⵉⵙⵜⴰⵢⵏ">+200 شاب مستفيد</span></div>
+    <div class="achieve-item"><i class="fas fa-graduation-cap"></i> <span data-ar="دورات تدريبية كل اسبوع" data-fr="Sessions d'entraînement chaque semaine" data-ber="ⵉⵙⵓⵔⵉⵏ ⵏ ⵓⵙⵎⵓⵜⵜⴳ ⴽⵓ ⵉⵎⴰⵍⴰⵙⵙ">دورات تدريبية كل اسبوع</span></div>
+</div>
+
+<div class="footer-copyright">
+    <div class="copyright-langs">
+        <span class="cr-ar">جميع الحقوق محفوظة — جمعية آيت معلا الكبرى للرياضة والشباب  2026 ©️</span>
+        <span class="cr-sep"></span>
+    </div>
+    <div class="dev-signature">
+        <span class="sub">developed by</span>
+        <span class="sig">ACHRAF AIT HMIDDOUCH</span>
+    </div>
+</div>
+
+<!-- نافذة الدعم المنبثقة -->
+<div id="support-popup" class="sp-overlay" style="display: none;">
+    <div class="sp-card">
+        <span class="sp-close" onclick="hideSupportPopup()">&times;</span>
+        <div class="sp-icon">❤️</div>
+        <h3 data-ar="دعم جمعية آيت مـعلا" data-fr="Soutenir l'association Aït Maâlla" data-ber="ⵙⵇⵇⵉⵎ ⵜⴰⵎⵙⵉⵔⵜ ⵏ ⴰⵢⵜ ⵎⵄⵍⵍⴰ">دعم جمعية آيت مـعلا</h3>
+        <p data-ar="ساهم معنا في دعم مدرسة كرة القدم والأنشطة الشبابية بالمنطقة." data-fr="Participez avec nous au soutien de l'école de football et des activités jeunesse." data-ber="ⴽⴽⵙ ⴷ ⵏⵖ ⵙ ⵓⵙⴷⴷⵉ ⵏ ⵜⵎⴷⵔⴰⵡⵜ ⵏ ⵓⵣⵓⵍⵣⵍ.">ساهم معنا في دعم مدرسة كرة القدم والأنشطة الشبابية بالمنطقة.</p>
+        <div class="sp-actions">
+            <a href="#support" class="sp-btn-main" onclick="hideSupportPopup()" data-ar="اكتشف كيف تدعمنا" data-fr="Découvrez comment nous soutenir" data-ber="ⵙⵙⵉⵜⵉⵡ ⵎⴰⵎⴽ ⴰⴷ ⵜⵙⵇⵇⵉⵎⴷ">اكتشف كيف تدعمنا</a>
+            <button class="sp-btn-sec" onclick="hideSupportPopup()" data-ar="لاحقاً" data-fr="Plus tard" data-ber="ⵉⵎⵉ ⵢⴰⴷ">لاحقاً</button>
+        </div>
+    </div>
+</div>
+
+<!-- ===== FIX 3: كل الـ scripts في آخر body — بعد ما يكمل DOM ===== -->
+<script src="script.js"></script>
+<script src="animations.js"></script>
+
+<script>
+    /* ===== hamburger toggle ===== */
+    function toggleMenu() {
+        const nav = document.querySelector('.nav-links');
+        nav.classList.toggle('open');
+    }
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.remove('open');
+        });
+    });
+
+    /* ===== scroll to top ===== */
+    function scrollToTop(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ===== modal open/close ===== */
+    function openModal(id) {
+        const modal = document.getElementById(id);
+        if (modal) {
+            modal.style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+    }
+    function closeModal(id) {
+        const modal = document.getElementById(id);
+        if (modal) modal.style.display = "none";
+        const anyOpen = document.querySelectorAll('.modal[style*="flex"]');
+        if (anyOpen.length === 0) document.body.style.overflow = "auto";
+    }
+
+    /* ===== image zoom ===== */
+    function zoomImg(imgSrc) {
+        document.getElementById('viewerImg').src = imgSrc;
+        document.getElementById('imageViewer').style.display = "flex";
+    }
+    function closeViewer() {
+        document.getElementById('imageViewer').style.display = "none";
+    }
+
+    /* ===== close modal on outside click ===== */
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.style.display = "none";
+            const anyOpen = document.querySelectorAll('.modal[style*="flex"]');
+            if (anyOpen.length === 0) document.body.style.overflow = "auto";
+        }
+    };
+
+    /* ===== copy RIB ===== */
+    function copyRIB() {
+        const rib = document.getElementById('rib-value').innerText;
+        navigator.clipboard.writeText(rib);
+        alert('تم نسخ رقم الحساب بنجاح');
+    }
+
+    /* ===== support popup ===== */
+    function hideSupportPopup() {
+        document.getElementById('support-popup').style.display = 'none';
+    }
+
+    /* ===== language switcher ===== */
+    function switchLang(lang) {
+        const isAr = lang === 'ar';
+        const isBer = lang === 'ber';
+        document.documentElement.lang = lang;
+        document.documentElement.dir = (isAr || isBer) ? 'rtl' : 'ltr';
+        document.querySelectorAll('[data-ar]').forEach(el => {
+            const txt = el.getAttribute('data-' + lang);
+            if (txt) el.textContent = txt;
+        });
+        document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+        const activeBtn = document.getElementById('btn-' + lang);
+        if (activeBtn) activeBtn.classList.add('active');
+        localStorage.setItem('siteLang', lang);
+    }
+
+    /* ===== DOMContentLoaded ===== */
+    document.addEventListener("DOMContentLoaded", function () {
+        const savedLang = localStorage.getItem('siteLang') || 'ar';
+        if (savedLang !== 'ar') switchLang(savedLang);
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.scrollTo(0, 0);
+        setTimeout(function () {
+            const popup = document.getElementById('support-popup');
+            if (popup) popup.style.display = 'flex';
+        }, 3000);
+    });
+</script>
+
+<style>
+    html { scroll-behavior: smooth; }
+    .sp-overlay { position:fixed;z-index:9999999;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px); }
+    .sp-card { background:#0f172a;padding:40px;border-radius:20px;text-align:center;border:1px solid #c5a059;max-width:400px;position:relative;box-shadow:0 10px 40px rgba(0,0,0,0.5); }
+    .sp-icon { font-size:50px;margin-bottom:15px; }
+    .sp-card h3 { color:#c5a059;margin-bottom:10px;font-family:sans-serif; }
+    .sp-card p { color:#cbd5e1;margin-bottom:25px;line-height:1.5; }
+    .sp-actions { display:flex;gap:10px;justify-content:center; }
+    .sp-btn-main { background:#c5a059;color:#050a14;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold; }
+    .sp-btn-sec { background:transparent;color:#94a3b8;border:1px solid #334155;padding:12px 20px;border-radius:8px;cursor:pointer; }
+    .sp-close { position:absolute;top:15px;right:20px;color:#fff;font-size:30px;cursor:pointer; }
+</style>
+
+</body>
+</html>
